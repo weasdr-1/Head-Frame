@@ -1,0 +1,11 @@
+Head Frame bundles the UnityCapture DirectShow filter to expose its rendered
+frames as a Windows camera device.
+
+Project: https://github.com/schellingb/UnityCapture
+The UnityCapture README identifies UnityCaptureFilter as MIT licensed.
+Only the DirectShow filter binaries are bundled; no UnityCapture plugin code
+is included.
+
+The virtual camera bridge uses pyvirtualcam 0.15.0:
+https://github.com/letmaik/pyvirtualcam
+License: MIT
