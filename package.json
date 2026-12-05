@@ -1,0 +1,8 @@
+{
+  "name": "headframe",
+  "version": "1.0.3",
+  "description": "Local camera and video head tracking app",
+  "main": "main.cjs",
+  "license": "UNLICENSED",
+  "type": "commonjs"
+}
